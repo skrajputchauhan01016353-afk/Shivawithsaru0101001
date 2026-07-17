@@ -1,0 +1,2286 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divya Professional Salon & Academy - Bridal Makeup, Facial, Hair & Beauty Services</title>
+<meta name="description" content="Divya Professional Salon & Academy - Bridal makeup, facials, waxing, hair treatments (Keratin, Smoothening), eyebrow threading and more. Book your appointment today via WhatsApp.">
+<meta name="keywords" content="bridal makeup, salon near me, facial, waxing, keratin treatment, hair smoothening, eyebrow threading, beauty parlour, Divya Salon">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Divya Professional Salon & Academy">
+<meta property="og:description" content="Bridal Makeup, Facial, Hair & Beauty Services - Book now via WhatsApp.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:wght@300;400;500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root {
+    --pink: #e8698a;
+    --deep-pink: #c94b6d;
+    --light-pink: #fce8ee;
+    --blush: #f9d0dc;
+    --gold: #c9923f;
+    --light-gold: #f0d080;
+    --dark-gold: #9a6b20;
+    --cream: #fdf6f0;
+    --white: #ffffff;
+    --dark: #2a1a1f;
+    --text: #4a2f38;
+    --shadow: 0 8px 32px rgba(201,75,109,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    background: rgba(253,246,240,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,146,63,0.25);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+    box-shadow: 0 2px 20px rgba(201,75,109,0.1);
+  }
+
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo .logo-icon {
+    width: 44px; height: 44px;
+    border-radius: 50%; overflow: hidden; flex-shrink: 0;
+    background: transparent;
+    box-shadow: 0 3px 14px rgba(201,146,63,0.35);
+  }
+  .logo-icon img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+  .nav-logo-text .main {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; color: var(--deep-pink); font-weight: 700; line-height: 1;
+  }
+  .nav-logo-text .sub {
+    font-size: 0.6rem; color: var(--dark-gold);
+    letter-spacing: 2px; text-transform: uppercase; font-weight: 600;
+  }
+
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--text);
+    font-size: 0.88rem; font-weight: 500; letter-spacing: 0.5px;
+    transition: color 0.3s; position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; left: 0;
+    width: 0; height: 2px;
+    background: linear-gradient(90deg, var(--pink), var(--gold));
+    transition: width 0.3s;
+  }
+  .nav-links a:hover { color: var(--deep-pink); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-book-btn {
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none;
+    padding: 0.55rem 1.4rem; border-radius: 25px;
+    font-size: 0.85rem; font-weight: 600;
+    cursor: pointer; text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px rgba(232,105,138,0.4);
+  }
+  .nav-book-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(232,105,138,0.5); }
+  .hamburger { display: none; font-size: 1.5rem; cursor: pointer; color: var(--deep-pink); }
+
+  /* ===== HERO ===== */
+  #home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fce8ee 0%, #fdf6f0 40%, #fff8e8 100%);
+    display: flex; align-items: center;
+    padding: 80px 4rem 0;
+    position: relative; overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute; top: -50px; right: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(232,105,138,0.12), transparent 70%);
+    border-radius: 50%;
+  }
+  #home::after {
+    content: '';
+    position: absolute; bottom: -80px; left: -60px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(201,146,63,0.1), transparent 70%);
+    border-radius: 50%;
+  }
+
+  .petal {
+    position: absolute;
+    background: radial-gradient(circle at 30% 30%, rgba(232,105,138,0.22), rgba(232,105,138,0.04));
+    border-radius: 50% 0 50% 0;
+    animation: float 6s ease-in-out infinite;
+  }
+  .petal:nth-child(1) { width: 55px; height: 55px; top: 14%; left: 7%; animation-delay: 0s; transform: rotate(45deg); }
+  .petal:nth-child(2) { width: 38px; height: 38px; top: 62%; right: 11%; animation-delay: 2s; }
+  .petal:nth-child(3) { width: 28px; height: 28px; top: 28%; right: 22%; animation-delay: 4s; }
+  @keyframes float {
+    0%,100% { transform: translateY(0) rotate(45deg); }
+    50% { transform: translateY(-20px) rotate(45deg); }
+  }
+
+  .hero-content { flex: 1; z-index: 1; max-width: 600px; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: linear-gradient(135deg, rgba(232,105,138,0.15), rgba(201,146,63,0.15));
+    border: 1px solid rgba(201,146,63,0.35);
+    color: var(--dark-gold);
+    padding: 0.4rem 1rem; border-radius: 20px;
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 1px; text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    animation: fadeInUp 0.6s ease both;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+    line-height: 1.1; color: var(--dark);
+    margin-bottom: 0.5rem;
+    animation: fadeInUp 0.7s ease 0.1s both;
+  }
+  .hero-title .highlight {
+    background: linear-gradient(135deg, var(--deep-pink), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem; color: var(--gold);
+    font-style: italic; margin-bottom: 1.2rem;
+    animation: fadeInUp 0.7s ease 0.2s both;
+  }
+
+  .hero-desc {
+    color: #7a5060; font-size: 0.95rem; line-height: 1.8;
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.7s ease 0.3s both;
+  }
+
+  .hero-btns {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    animation: fadeInUp 0.7s ease 0.4s both;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none;
+    padding: 0.85rem 2rem; border-radius: 30px;
+    font-size: 0.95rem; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: all 0.3s;
+    box-shadow: 0 6px 20px rgba(232,105,138,0.4);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(232,105,138,0.5); }
+
+  .btn-secondary {
+    background: transparent; color: var(--deep-pink);
+    border: 2px solid var(--pink);
+    padding: 0.85rem 2rem; border-radius: 30px;
+    font-size: 0.95rem; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: all 0.3s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-secondary:hover { background: var(--blush); transform: translateY(-3px); }
+
+  .hero-stats {
+    display: flex; gap: 2.5rem; margin-top: 2.5rem;
+    animation: fadeInUp 0.7s ease 0.5s both;
+  }
+  .stat h3 { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--deep-pink); }
+  .stat p { font-size: 0.78rem; color: #9a7080; }
+
+  .hero-image {
+    flex: 1; display: flex; justify-content: center; align-items: center;
+    z-index: 1; animation: fadeInUp 0.8s ease 0.3s both;
+  }
+
+  .hero-card {
+    width: 320px;
+    background: linear-gradient(145deg, rgba(255,255,255,0.92), rgba(252,232,238,0.85));
+    border-radius: 30px;
+    border: 1px solid rgba(201,146,63,0.2);
+    box-shadow: 0 20px 60px rgba(201,75,109,0.2), inset 0 1px 0 rgba(255,255,255,0.8);
+    padding: 2rem; position: relative; overflow: hidden;
+  }
+  .hero-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--pink), var(--gold), var(--pink));
+  }
+  .hero-card-icon { font-size: 5.5rem; text-align: center; display: block; padding: 0.8rem 0 0.3rem; }
+  .hero-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem; color: var(--deep-pink); text-align: center; margin-bottom: 0.3rem;
+  }
+  .hero-card .tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem; color: var(--gold); font-style: italic;
+    text-align: center; margin-bottom: 1rem;
+  }
+  .hero-card-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1rem; }
+  .tag {
+    background: linear-gradient(135deg, rgba(232,105,138,0.12), rgba(201,146,63,0.12));
+    border: 1px solid rgba(201,146,63,0.25);
+    color: var(--dark-gold);
+    padding: 0.3rem 0.8rem; border-radius: 15px;
+    font-size: 0.7rem; font-weight: 500;
+  }
+  .hero-card-phone {
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.12));
+    border: 1px solid rgba(201,146,63,0.2);
+    border-radius: 14px; padding: 0.7rem 1rem;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; color: var(--deep-pink); font-weight: 700;
+  }
+  .hero-card-phone span { font-size: 0.68rem; color: #9a8090; display: block; font-family: 'Poppins', sans-serif; font-weight: 400; margin-bottom: 2px; }
+
+  /* ===== OFFER BANNER ===== */
+  .offer-banner {
+    background: linear-gradient(135deg, var(--deep-pink), #9a3060, var(--dark-gold));
+    color: white; padding: 1rem 2rem;
+    text-align: center; position: relative; overflow: hidden;
+  }
+  .offer-banner::before {
+    content: '🌺 🌺 🌺';
+    position: absolute; left: 2rem; top: 50%; transform: translateY(-50%);
+    font-size: 1rem; opacity: 0.5;
+  }
+  .offer-banner p { font-size: 0.95rem; font-weight: 500; }
+  .offer-banner strong { color: var(--light-gold); font-size: 1.05rem; }
+
+  /* ===== SECTIONS COMMON ===== */
+  section { padding: 5rem 4rem; }
+  .section-header { text-align: center; margin-bottom: 3.5rem; }
+  .section-label {
+    display: inline-block; color: var(--gold);
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 0.8rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    color: var(--dark); line-height: 1.2;
+  }
+  .section-title .gold { color: var(--gold); }
+  .section-title .pink { color: var(--deep-pink); }
+  .section-divider {
+    width: 60px; height: 3px;
+    background: linear-gradient(90deg, var(--pink), var(--gold));
+    margin: 1rem auto 0; border-radius: 2px;
+  }
+
+  /* ===== ABOUT ===== */
+  #about { background: white; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .about-img-box {
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.15));
+    border-radius: 24px; height: 420px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid rgba(201,146,63,0.2); font-size: 9rem;
+    position: relative; overflow: hidden;
+  }
+  .about-img-box::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--pink), var(--gold));
+  }
+  .about-float-tag {
+    position: absolute; bottom: -15px; right: -15px;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    border-radius: 18px; padding: 1rem 1.4rem;
+    color: white; text-align: center;
+    box-shadow: 0 8px 24px rgba(232,105,138,0.4);
+  }
+  .about-float-tag .num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; line-height: 1; }
+  .about-float-tag .lbl { font-size: 0.62rem; letter-spacing: 1px; text-transform: uppercase; opacity: 0.9; }
+
+  .about-content .pre-title { font-size: 0.78rem; color: var(--gold); font-weight: 600; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 0.8rem; }
+  .about-content h2 { font-family: 'Playfair Display', serif; font-size: 2.1rem; color: var(--dark); margin-bottom: 0.4rem; line-height: 1.2; }
+  .about-sub { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--gold); font-style: italic; margin-bottom: 1.5rem; }
+  .about-text { font-size: 0.93rem; color: #7a5060; line-height: 1.85; margin-bottom: 1.2rem; }
+  .about-points { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1.2rem; }
+  .about-points li { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--text); font-weight: 500; }
+  .about-points li .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, var(--pink), var(--gold)); }
+
+  /* ===== SERVICES ===== */
+  #services { background: var(--cream); }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  .service-card {
+    background: white; border-radius: 20px;
+    padding: 1.8rem; border: 1px solid rgba(201,146,63,0.15);
+    transition: all 0.3s; position: relative; overflow: hidden;
+  }
+  .service-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: linear-gradient(90deg, var(--pink), var(--gold));
+    transform: scaleX(0); transition: transform 0.3s;
+  }
+  .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    width: 58px; height: 58px;
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.15));
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.7rem; margin-bottom: 1rem;
+  }
+  .service-card h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--dark); margin-bottom: 0.5rem; }
+  .service-card p { font-size: 0.83rem; color: #9a7080; line-height: 1.7; margin-bottom: 1rem; }
+  .service-price { display: flex; align-items: center; justify-content: space-between; padding-top: 1rem; border-top: 1px solid rgba(201,146,63,0.15); }
+  .price { font-weight: 700; color: var(--deep-pink); font-size: 1rem; }
+  .book-service-btn {
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none;
+    padding: 0.4rem 1rem; border-radius: 20px;
+    font-size: 0.78rem; font-weight: 600;
+    cursor: pointer; transition: all 0.2s; text-decoration: none;
+  }
+  .book-service-btn:hover { transform: scale(1.05); }
+
+  /* ===== GALLERY ===== */
+  #gallery { background: white; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .gallery-item {
+    border-radius: 16px; overflow: hidden; position: relative;
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.15));
+    aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
+    transition: transform 0.3s; border: 1px solid rgba(201,146,63,0.2);
+  }
+  .gallery-item:hover { transform: scale(1.02); }
+  .gallery-item:first-child { grid-column: span 2; aspect-ratio: 2/1; }
+  .gallery-placeholder { text-align: center; padding: 2rem; }
+  .gallery-placeholder .g-icon { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+  .gallery-placeholder p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1rem; color: #9a7080; }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(201,75,109,0.7), transparent);
+    opacity: 0; transition: opacity 0.3s;
+    display: flex; align-items: flex-end; padding: 1rem;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-overlay span { color: white; font-size: 0.85rem; font-weight: 600; }
+
+  /* ===== OFFERS ===== */
+  #offers { background: var(--cream); }
+  .offers-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  .offer-card {
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.1));
+    border-radius: 20px; padding: 2rem;
+    border: 1px solid rgba(201,146,63,0.25);
+    text-align: center; position: relative; overflow: hidden; transition: all 0.3s;
+  }
+  .offer-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+  .offer-card .badge {
+    position: absolute; top: 1rem; right: 1rem;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; padding: 0.3rem 0.8rem;
+    border-radius: 20px; font-size: 0.75rem; font-weight: 700;
+  }
+  .offer-card .offer-icon { font-size: 3rem; margin-bottom: 0.8rem; }
+  .offer-card h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--dark); margin-bottom: 0.5rem; }
+  .offer-card p { font-size: 0.83rem; color: #9a7080; line-height: 1.7; }
+  .offer-card .offer-price { margin-top: 1rem; font-size: 1.5rem; font-weight: 700; color: var(--deep-pink); }
+  .offer-card .offer-price span { text-decoration: line-through; color: #bbb; font-size: 1rem; margin-left: 6px; }
+
+  /* ===== BOOKING ===== */
+  #booking { background: linear-gradient(135deg, #2a1a1f, #4a2030); color: white; }
+  #booking .section-title { color: white; }
+  #booking .section-label { color: var(--light-gold); }
+  .booking-container {
+    max-width: 700px; margin: 0 auto;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,146,63,0.25);
+    border-radius: 24px; padding: 3rem;
+    backdrop-filter: blur(10px);
+  }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  .form-full { grid-column: span 2; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-group label { font-size: 0.82rem; font-weight: 500; color: rgba(255,255,255,0.7); letter-spacing: 0.5px; }
+  .form-group input, .form-group select, .form-group textarea {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(201,146,63,0.25);
+    border-radius: 10px; padding: 0.75rem 1rem;
+    color: white; font-family: 'Poppins', sans-serif; font-size: 0.9rem;
+    transition: border-color 0.3s; outline: none;
+    appearance: none; -webkit-appearance: none;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,146,63,0.15); }
+  .form-group select option { background: #2a1a1f; }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,255,255,0.35); }
+  .form-group textarea { min-height: 90px; resize: vertical; }
+  .submit-btn {
+    width: 100%; background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none; padding: 1rem 2rem; border-radius: 12px;
+    font-size: 1rem; font-weight: 600; cursor: pointer; margin-top: 1.5rem; transition: all 0.3s;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(232,105,138,0.5); }
+  .booking-note { text-align: center; margin-top: 1.5rem; font-size: 0.8rem; color: rgba(255,255,255,0.5); display: flex; align-items: center; justify-content: center; gap: 6px; }
+  .booking-success { display: none; text-align: center; padding: 2rem; }
+  .booking-success .success-icon { font-size: 4rem; margin-bottom: 1rem; }
+  .booking-success h3 { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--light-gold); margin-bottom: 0.5rem; }
+  .booking-success p { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+
+  /* ===== REVIEWS ===== */
+  #reviews { background: white; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+  .review-card {
+    background: var(--cream); border-radius: 20px;
+    padding: 1.8rem; border: 1px solid rgba(201,146,63,0.12);
+    transition: all 0.3s; position: relative;
+  }
+  .review-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .review-card::before {
+    content: '"'; position: absolute; top: 1rem; right: 1.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem; color: rgba(232,105,138,0.12); line-height: 1;
+  }
+  .review-stars { color: var(--gold); font-size: 1rem; margin-bottom: 0.8rem; }
+  .review-card p { font-size: 0.88rem; color: #7a5060; line-height: 1.8; margin-bottom: 1.2rem; font-style: italic; }
+  .reviewer { display: flex; align-items: center; gap: 0.8rem; }
+  .reviewer-avatar {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-weight: 700; font-size: 1.1rem;
+  }
+  .reviewer-info h4 { font-size: 0.9rem; font-weight: 600; color: var(--dark); }
+  .reviewer-info span { font-size: 0.75rem; color: #9a8090; }
+
+  /* ===== PAYMENT ===== */
+  #payment { background: var(--cream); }
+  .payment-container { max-width: 600px; margin: 0 auto; text-align: center; }
+  .payment-cards { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin: 2rem 0; }
+  .payment-method {
+    background: white; border: 2px solid rgba(201,146,63,0.2);
+    border-radius: 16px; padding: 1.2rem 1.8rem;
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    transition: all 0.3s; cursor: pointer; min-width: 130px;
+  }
+  .payment-method:hover { border-color: var(--gold); transform: translateY(-3px); background: var(--blush); }
+  .payment-method .pay-icon { font-size: 2rem; }
+  .payment-method span { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+  .upi-box {
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.1));
+    border: 1px solid rgba(201,146,63,0.3);
+    border-radius: 16px; padding: 1.5rem; margin-top: 1.5rem;
+  }
+  .upi-box p { font-size: 0.85rem; color: #9a7080; margin-bottom: 0.5rem; }
+  .upi-id { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--deep-pink); font-weight: 700; }
+
+  /* ===== CONTACT ===== */
+  #contact { background: white; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-item {
+    display: flex; gap: 1rem; align-items: flex-start;
+    background: var(--cream); border-radius: 16px; padding: 1.2rem;
+    border: 1px solid rgba(201,146,63,0.12); transition: all 0.3s;
+  }
+  .contact-item:hover { transform: translateX(5px); box-shadow: var(--shadow); }
+  .contact-icon {
+    width: 48px; height: 48px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.15));
+    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; color: var(--deep-pink);
+  }
+  .contact-item h4 { font-size: 0.82rem; color: #9a8090; margin-bottom: 0.2rem; }
+  .contact-item p, .contact-item a { font-size: 0.92rem; color: var(--dark); text-decoration: none; font-weight: 500; }
+  .contact-item a:hover { color: var(--deep-pink); }
+  .map-placeholder {
+    background: linear-gradient(135deg, var(--blush), rgba(201,146,63,0.1));
+    border-radius: 20px; height: 320px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 1rem; border: 1px solid rgba(201,146,63,0.2);
+    font-size: 3rem; color: var(--deep-pink);
+    cursor: pointer; transition: all 0.3s; text-decoration: none;
+  }
+  .map-placeholder:hover { transform: scale(1.02); box-shadow: var(--shadow); }
+  .map-placeholder p { font-size: 0.9rem; color: #9a7080; font-style: italic; text-align: center; padding: 0 2rem; }
+  .map-placeholder span { font-size: 0.82rem; color: var(--gold); font-weight: 500; }
+
+  /* ===== WHATSAPP ===== */
+  .whatsapp-btn {
+    position: fixed; bottom: 2rem; right: 2rem; z-index: 999;
+    background: #25D366; color: white;
+    width: 60px; height: 60px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.8rem; box-shadow: 0 6px 25px rgba(37,211,102,0.5);
+    text-decoration: none; transition: all 0.3s; animation: pulse-green 2s infinite;
+  }
+  .whatsapp-btn:hover { transform: scale(1.15); }
+  @keyframes pulse-green {
+    0%,100% { box-shadow: 0 6px 25px rgba(37,211,102,0.5); }
+    50% { box-shadow: 0 6px 35px rgba(37,211,102,0.8); }
+  }
+
+  /* ===== FOOTER ===== */
+  footer { background: var(--dark); color: rgba(255,255,255,0.7); padding: 3rem 4rem 1.5rem; }
+  .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; margin-bottom: 2.5rem; }
+  .footer-brand .brand-name { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: white; margin-bottom: 0.2rem; }
+  .footer-brand .brand-sub { font-size: 0.65rem; color: var(--light-gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 0.8rem; display: block; }
+  .footer-brand p { font-size: 0.83rem; line-height: 1.8; color: rgba(255,255,255,0.5); }
+  footer h4 { color: var(--light-gold); font-size: 0.9rem; margin-bottom: 1rem; letter-spacing: 1px; text-transform: uppercase; }
+  footer ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+  footer ul li a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+  footer ul li a:hover { color: var(--light-gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.78rem; color: rgba(255,255,255,0.35);
+  }
+  .footer-bottom .heart { color: var(--pink); }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 768px) {
+    nav { padding: 0 1rem; }
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: var(--cream); padding: 1rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    .nav-links.open { display: flex; }
+    .hamburger { display: block; }
+    .nav-book-btn { display: none; }
+    #home { flex-direction: column; padding: 100px 1.5rem 3rem; text-align: center; }
+    .hero-btns { justify-content: center; }
+    .hero-stats { justify-content: center; flex-wrap: wrap; gap: 1.5rem; }
+    .hero-image { margin-top: 2rem; width: 100%; }
+    .hero-card { width: 100%; }
+    section { padding: 3rem 1.5rem; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-img-box { height: 280px; }
+    .services-grid, .offers-grid, .reviews-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item:first-child { grid-column: span 2; }
+    .form-grid { grid-template-columns: 1fr; }
+    .form-full { grid-column: span 1; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; gap: 1.5rem; }
+    .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+    .booking-container { padding: 1.5rem; }
+  }
+
+  /* ===== BRIDAL SPECIAL CARD ===== */
+  .bridal-special {
+    padding: 0 !important;
+    overflow: hidden !important;
+    border: 2px solid rgba(201,146,63,0.4) !important;
+    cursor: pointer;
+  }
+  .bridal-card-img-wrap {
+    position: relative; width: 100%; height: 220px; overflow: hidden;
+  }
+  .bridal-thumb {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.4s ease; display: block;
+  }
+  .bridal-special:hover .bridal-thumb { transform: scale(1.07); }
+  .bridal-card-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(201,75,109,0.72), rgba(201,75,109,0.1));
+    display: flex; align-items: flex-end; justify-content: center;
+    padding-bottom: 1rem; opacity: 0; transition: opacity 0.3s;
+  }
+  .bridal-special:hover .bridal-card-overlay { opacity: 1; }
+  .bridal-card-overlay span {
+    color: white; font-weight: 700; font-size: 0.95rem;
+    background: rgba(255,255,255,0.18); padding: 0.4rem 1.2rem;
+    border-radius: 20px; border: 1px solid rgba(255,255,255,0.4);
+  }
+  .bridal-card-badge {
+    position: absolute; top: 210px; right: 1rem;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; padding: 0.25rem 0.8rem;
+    border-radius: 20px; font-size: 0.72rem; font-weight: 700;
+  }
+  .bridal-special h3, .bridal-special p, .bridal-special .service-price { padding: 0 1.4rem; }
+  .bridal-special h3 { padding-top: 2.2rem; }
+  .bridal-special .service-price { padding-bottom: 1.2rem; }
+
+  /* ===== BRIDAL POPUP ===== */
+  .bridal-popup-overlay {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(20,8,12,0.78); backdrop-filter: blur(6px);
+    padding: 1rem; overflow-y: auto; animation: popFadeIn 0.25s ease;
+    align-items: flex-start; justify-content: center;
+  }
+  .bridal-popup-overlay.open { display: flex; }
+  @keyframes popFadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .bridal-popup {
+    background: linear-gradient(145deg, #fff8f0, #fce8ee);
+    border-radius: 28px; border: 1px solid rgba(201,146,63,0.35);
+    max-width: 520px; width: 100%; padding: 0;
+    box-shadow: 0 30px 80px rgba(201,75,109,0.3); overflow: hidden;
+    animation: popSlideUp 0.35s ease; margin: 1rem auto;
+  }
+  @keyframes popSlideUp { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  .popup-header {
+    background: linear-gradient(135deg, var(--deep-pink), #9a3060, var(--dark-gold));
+    padding: 1.8rem 2rem 1.4rem; text-align: center; position: relative;
+  }
+  .popup-close {
+    position: absolute; top: 1rem; right: 1.2rem;
+    background: rgba(255,255,255,0.2); border: none; color: white;
+    width: 36px; height: 36px; border-radius: 50%; font-size: 1.2rem;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+  }
+  .popup-close:hover { background: rgba(255,255,255,0.35); }
+  .popup-header h2 { font-family: 'Playfair Display', serif; color: white; font-size: 1.7rem; margin-bottom: 0.3rem; }
+  .popup-header p { color: rgba(255,255,255,0.82); font-size: 0.88rem; }
+  .popup-freebies {
+    display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; padding: 1rem 1.5rem 0;
+  }
+  .freebie-tag {
+    background: linear-gradient(135deg, rgba(232,105,138,0.15), rgba(201,146,63,0.15));
+    border: 1px solid rgba(201,146,63,0.4); color: var(--dark-gold);
+    padding: 0.35rem 0.9rem; border-radius: 20px; font-size: 0.78rem; font-weight: 600;
+  }
+  .popup-packages { padding: 1rem 1rem 1rem; display: flex; flex-direction: column; gap: 1.2rem; }
+  .pkg-card {
+    background: white; border-radius: 18px; border: 1px solid rgba(201,146,63,0.2);
+    overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 4px 16px rgba(201,75,109,0.08); transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .pkg-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(201,75,109,0.18); }
+  .pkg-img-wrap { position: relative; height: 620px; overflow: hidden; width: 100%; }
+  .pkg-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .pkg-img-label {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(42,26,31,0.8), transparent);
+    color: white; font-size: 0.68rem; font-weight: 600; padding: 0.5rem 0.6rem;
+  }
+  .pkg-info { padding: 1.2rem 1.4rem 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .pkg-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--dark); font-weight: 700; }
+  .pkg-desc { font-size: 0.78rem; color: #9a7080; line-height: 1.6; flex: 1; }
+  .pkg-includes { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
+  .pkg-tag {
+    background: rgba(232,105,138,0.12); border: 1px solid rgba(232,105,138,0.3);
+    color: var(--deep-pink); padding: 0.28rem 0.7rem; border-radius: 12px; font-size: 0.75rem; font-weight: 600;
+  }
+  .pkg-price-row {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid rgba(201,146,63,0.15);
+  }
+  .pkg-price { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--deep-pink); font-weight: 700; }
+  .pkg-price del { color: #ccc; font-size: 0.85rem; margin-left: 4px; font-family: 'Poppins', sans-serif; }
+  .pkg-book-btn {
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none; padding: 0.4rem 1rem; border-radius: 20px;
+    font-size: 0.78rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: all 0.2s;
+  }
+  .pkg-book-btn:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(232,105,138,0.4); }
+  .popup-footer {
+    background: linear-gradient(135deg, rgba(232,105,138,0.08), rgba(201,146,63,0.08));
+    border-top: 1px solid rgba(201,146,63,0.2); padding: 1.2rem 1.5rem; text-align: center;
+  }
+  .popup-footer p { font-size: 0.82rem; color: #9a7080; margin-bottom: 0.8rem; }
+  .popup-wa-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #25D366; color: white; padding: 0.7rem 1.8rem;
+    border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.9rem;
+    transition: all 0.2s; box-shadow: 0 4px 15px rgba(37,211,102,0.35);
+  }
+  .popup-wa-btn:hover { transform: translateY(-2px); }
+  @media (max-width: 600px) {
+    .pkg-card { grid-template-columns: 1fr; }
+    .pkg-img-wrap { height: 500px; }
+  }
+
+
+  /* ===== PACKAGE 3 SLIDER ===== */
+  .pkg-slider-wrap { position: relative; overflow: hidden; height: 620px; background: #1a0a0f; }
+  .pkg-slider-track { display: flex; height: 100%; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1); }
+  .pkg-slide { min-width: 100%; height: 100%; flex-shrink: 0; }
+  .pkg-slide img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+  .slider-btn {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,0.22); backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(255,255,255,0.4); color: white;
+    width: 40px; height: 40px; border-radius: 50%; font-size: 1.1rem;
+    cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s;
+  }
+  .slider-btn:hover { background: rgba(201,75,109,0.6); }
+  .slider-btn.prev { left: 10px; }
+  .slider-btn.next { right: 10px; }
+  .slider-dots {
+    position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%);
+    display: flex; gap: 7px;
+  }
+  .slider-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: rgba(255,255,255,0.45); cursor: pointer;
+    transition: background 0.2s, transform 0.2s; border: none;
+  }
+  .slider-dot.active { background: white; transform: scale(1.3); }
+  .pkg-img-label-slider {
+    position: absolute; bottom: 36px; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(42,26,31,0.75), transparent);
+    color: white; font-size: 0.72rem; font-weight: 700;
+    padding: 0.5rem 1rem; letter-spacing: 0.5px; text-align: center;
+  }
+
+  /* ===== PLATINUM BADGE ===== */
+  .platinum-badge {
+    background: linear-gradient(135deg, #c9923f, #f0d080, #c9923f);
+    color: #2a1a1f; font-size: 0.7rem; font-weight: 800;
+    padding: 0.3rem 0.9rem; border-radius: 20px;
+    letter-spacing: 1px; text-transform: uppercase;
+    display: inline-block; margin-bottom: 0.4rem;
+    box-shadow: 0 3px 12px rgba(201,146,63,0.5);
+  }
+  .off-badge {
+    background: linear-gradient(135deg, #e8453c, #c0392b);
+    color: white; font-size: 0.78rem; font-weight: 800;
+    padding: 0.3rem 0.8rem; border-radius: 20px;
+    display: inline-block; margin-left: 6px;
+    box-shadow: 0 3px 10px rgba(232,69,60,0.4);
+  }
+  .pkg3-free-box {
+    background: linear-gradient(135deg, rgba(201,146,63,0.15), rgba(232,105,138,0.12));
+    border: 1.5px solid rgba(201,146,63,0.45);
+    border-radius: 14px; padding: 0.8rem 1rem; margin-top: 0.6rem;
+  }
+  .pkg3-free-title {
+    font-size: 0.72rem; font-weight: 800; color: var(--dark-gold);
+    letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.55rem;
+    display: flex; align-items: center; gap: 5px;
+  }
+  .pkg3-free-item {
+    display: flex; align-items: center; gap: 7px;
+    font-size: 0.8rem; color: var(--deep-pink); font-weight: 600;
+    padding: 0.22rem 0;
+  }
+  .pkg3-free-item::before { content: "✅"; font-size: 0.75rem; }
+
+
+  /* ===== REVIEW FORM ===== */
+  .review-form-wrap {
+    margin-top: 3rem;
+    background: linear-gradient(135deg, rgba(232,105,138,0.07), rgba(201,146,63,0.07));
+    border: 1.5px solid rgba(201,146,63,0.25);
+    border-radius: 24px; padding: 2rem 1.8rem;
+    max-width: 680px; margin-left: auto; margin-right: auto;
+  }
+  .review-form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; color: var(--dark);
+    text-align: center; margin-bottom: 0.3rem;
+  }
+  .review-form-sub {
+    text-align: center; font-size: 0.82rem; color: #9a7080;
+    margin-bottom: 1.5rem;
+  }
+  .star-selector { display: flex; justify-content: center; gap: 8px; margin-bottom: 1.2rem; }
+  .star-selector .star-btn {
+    font-size: 2.2rem; background: none; border: none;
+    cursor: pointer; color: #ddd; transition: color 0.15s, transform 0.15s;
+    line-height: 1;
+  }
+  .star-selector .star-btn.selected,
+  .star-selector .star-btn.hovered { color: var(--gold); transform: scale(1.15); }
+  .review-name-input, .review-service-select, .review-text-input {
+    width: 100%; padding: 0.75rem 1rem;
+    border: 1.5px solid rgba(201,146,63,0.25);
+    border-radius: 12px; font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem; color: var(--text);
+    background: white; outline: none;
+    transition: border-color 0.3s; margin-bottom: 0.9rem;
+  }
+  .review-name-input:focus, .review-service-select:focus, .review-text-input:focus {
+    border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,146,63,0.12);
+  }
+  .review-text-input { min-height: 100px; resize: vertical; }
+  .review-submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    color: white; border: none; padding: 0.9rem;
+    border-radius: 14px; font-size: 0.95rem; font-weight: 700;
+    cursor: pointer; transition: all 0.3s;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .review-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,105,138,0.4); }
+  .review-success-msg {
+    display: none; text-align: center; padding: 1rem;
+    background: linear-gradient(135deg, rgba(37,211,102,0.12), rgba(201,146,63,0.1));
+    border: 1px solid rgba(37,211,102,0.35); border-radius: 14px;
+    color: #1a7a40; font-weight: 600; font-size: 0.9rem; margin-top: 1rem;
+  }
+  /* New dynamic reviews */
+  .new-reviews-list { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 2rem; }
+  .new-review-card {
+    background: white; border-radius: 18px; padding: 1.4rem 1.6rem;
+    border: 1px solid rgba(201,146,63,0.15);
+    box-shadow: 0 4px 16px rgba(201,75,109,0.07);
+    animation: fadeInUp 0.5s ease;
+  }
+  .new-review-stars { color: var(--gold); font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .new-review-text { font-size: 0.88rem; color: #7a5060; line-height: 1.75; font-style: italic; margin-bottom: 0.9rem; }
+  .new-reviewer { display: flex; align-items: center; gap: 0.7rem; }
+  .new-reviewer-avatar {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--pink), var(--gold));
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    color: white; font-weight: 700; font-size: 1rem; flex-shrink: 0;
+  }
+  .new-reviewer-info h4 { font-size: 0.88rem; font-weight: 600; color: var(--dark); }
+  .new-reviewer-info span { font-size: 0.73rem; color: #9a8090; }
+
+
+  /* ===== REVIEW SUMMARY BAR ===== */
+  .review-summary {
+    display: flex; align-items: center; gap: 2rem;
+    background: white; border-radius: 20px; padding: 1.4rem 1.8rem;
+    border: 1px solid rgba(201,146,63,0.2);
+    box-shadow: 0 4px 20px rgba(201,75,109,0.08);
+    max-width: 680px; margin: 0 auto 2rem; flex-wrap: wrap;
+  }
+  .review-avg-block { text-align: center; min-width: 80px; }
+  .review-avg-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem; font-weight: 700; color: var(--deep-pink); line-height: 1;
+  }
+  .review-avg-stars { color: var(--gold); font-size: 1.1rem; margin: 0.2rem 0; }
+  .review-avg-label { font-size: 0.72rem; color: #9a8090; }
+  .review-bars { flex: 1; min-width: 180px; display: flex; flex-direction: column; gap: 5px; }
+  .review-bar-row { display: flex; align-items: center; gap: 8px; }
+  .review-bar-label { font-size: 0.72rem; color: #9a8090; width: 32px; text-align: right; white-space: nowrap; }
+  .review-bar-track {
+    flex: 1; height: 7px; background: #f0e0e6; border-radius: 10px; overflow: hidden;
+  }
+  .review-bar-fill {
+    height: 100%; background: linear-gradient(90deg, var(--pink), var(--gold));
+    border-radius: 10px; transition: width 0.6s ease;
+  }
+  .review-bar-count { font-size: 0.7rem; color: #9a8090; width: 16px; }
+  .review-total-block { text-align: center; min-width: 80px; }
+  .review-total-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 700; color: var(--gold);
+  }
+  .review-total-label { font-size: 0.72rem; color: #9a8090; }
+
+  /* ===== REVIEWS CONTAINER ===== */
+  .reviews-container { max-width: 680px; margin: 0 auto; }
+  .reviews-hidden { display: none !important; }
+  .load-more-btn {
+    display: block; width: 100%; max-width: 300px; margin: 1.5rem auto 0;
+    background: transparent; border: 2px solid var(--pink);
+    color: var(--deep-pink); padding: 0.75rem 1.5rem;
+    border-radius: 30px; font-size: 0.88rem; font-weight: 600;
+    cursor: pointer; transition: all 0.3s; text-align: center;
+  }
+  .load-more-btn:hover { background: var(--blush); transform: translateY(-2px); }
+  .load-more-btn.hidden { display: none; }
+
+
+  /* ===== ACHIEVEMENT SLIDER SECTION ===== */
+  .achievement-section {
+    padding: 4rem 1.5rem;
+    background: linear-gradient(135deg, #2a1a1f 0%, #1a0a0f 50%, #2a1a1f 100%);
+    position: relative; overflow: hidden;
+  }
+  .achievement-section::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 20% 50%, rgba(201,146,63,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 50%, rgba(232,105,138,0.1) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .achievement-section .section-label { color: var(--gold) !important; }
+  .achievement-section .section-title { color: white !important; }
+  .achievement-section .section-title span { color: var(--gold) !important; }
+
+  .ach-slider-outer { position: relative; max-width: 800px; margin: 0 auto; }
+  .ach-slider-wrap {
+    border-radius: 24px; overflow: hidden;
+    height: 620px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    border: 2px solid rgba(201,146,63,0.3);
+  }
+  .ach-track { display: flex; height: 100%; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+  .ach-slide { min-width: 100%; height: 100%; position: relative; flex-shrink: 0; }
+  .ach-slide img {
+    width: 100%; height: 100%; object-fit: cover; object-position: center top;
+    display: block;
+  }
+  .ach-caption {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(20,8,12,0.92) 0%, rgba(20,8,12,0.5) 60%, transparent 100%);
+    padding: 2rem 1.8rem 1.4rem;
+  }
+  .ach-caption-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), #f0d080);
+    color: #2a1a1f; font-size: 0.68rem; font-weight: 800;
+    padding: 0.2rem 0.7rem; border-radius: 12px;
+    letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.5rem;
+  }
+  .ach-caption h3 { color: white; font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 0.2rem; }
+  .ach-caption p { color: rgba(255,255,255,0.75); font-size: 0.78rem; }
+
+  .ach-btn {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,0.15); backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(255,255,255,0.3); color: white;
+    width: 44px; height: 44px; border-radius: 50%; font-size: 1.3rem;
+    cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .ach-btn:hover { background: rgba(201,146,63,0.6); border-color: var(--gold); }
+  .ach-btn.prev { left: -22px; }
+  .ach-btn.next { right: -22px; }
+  @media(max-width:600px) { .ach-btn.prev { left: 8px; } .ach-btn.next { right: 8px; } }
+
+  .ach-dots { display: flex; justify-content: center; gap: 8px; margin-top: 1.2rem; }
+  .ach-dot {
+    width: 8px; height: 8px; border-radius: 50%; border: none; cursor: pointer;
+    background: rgba(255,255,255,0.3); transition: all 0.3s;
+  }
+  .ach-dot.active { background: var(--gold); transform: scale(1.4); }
+
+  .ach-counter {
+    text-align: center; margin-top: 0.6rem;
+    font-size: 0.78rem; color: rgba(255,255,255,0.4); letter-spacing: 2px;
+  }
+
+  /* Achievement stats row */
+  .ach-stats {
+    display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;
+    margin-top: 2.5rem; padding-top: 2rem;
+    border-top: 1px solid rgba(201,146,63,0.2);
+  }
+  .ach-stat { text-align: center; }
+  .ach-stat-num {
+    font-family: 'Playfair Display', serif; font-size: 2rem;
+    font-weight: 700; color: var(--gold); display: block;
+  }
+  .ach-stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.55); letter-spacing: 0.5px; }
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">
+    <div class="logo-icon" style="width:48px;height:48px;border-radius:50%;overflow:hidden;background:transparent;padding:0;border:none;flex-shrink:0;">
+      <img src="images/img1.jpg" alt="Divya Salon Logo" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+    </div>
+    <div class="nav-logo-text">
+      <span class="main">Divya Professional Salon & Academy</span>
+      <span class="sub">Salon & Academy</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#offers">Offers</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#booking" class="nav-book-btn">✨ Book Now</a>
+  <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="petal"></div>
+  <div class="petal"></div>
+  <div class="petal"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-crown"></i> Premium Beauty Parlour
+    </div>
+    <h1 class="hero-title">
+      <span class="highlight">Divya</span><br>
+      Professional Salon & Academy
+    </h1>
+    <p class="hero-subtitle">✦ Sundar Chehra, Khush Dil ✦</p>
+    <p class="hero-desc">
+      Bridal Makeup, Facial, Bleach, Skin Treatment, Haircut, Waxing aur bahut kuch — sab ek hi jagah, trained beauticians ke expert haathon se. Abhi call karein: <strong style="color:var(--deep-pink)">95174 29173</strong>
+    </p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary"><i class="fab fa-whatsapp"></i> Appointment Book Karein</a>
+      <a href="#services" class="btn-secondary">💄 Services Dekhen</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><h3>500+</h3><p>Happy Clients</p></div>
+      <div class="stat"><h3>10+</h3><p>Services</p></div>
+      <div class="stat"><h3>Pro</h3><p>Bridal Makeup</p></div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="hero-card">
+      <span class="hero-card-icon">👰</span>
+      <h3>Divya Professional Salon & Academy</h3>
+      <p class="tagline">Aapki sundarta, hamari zimmedari</p>
+      <div class="hero-card-tags">
+        <span class="tag">Bridal Makeup</span>
+        <span class="tag">Facial</span>
+        <span class="tag">Bleach</span>
+        <span class="tag">Hair Styling</span>
+        <span class="tag">Waxing</span>
+      </div>
+      <div class="hero-card-phone">
+        <span>Call / WhatsApp</span>
+        📞 95174 29173
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER BANNER -->
+<div class="offer-banner">
+  <p>🎉 <strong>Special Offer:</strong> Bridal Package par special discount — Advance booking par extra savings milegi! Call: <strong>95174 29173</strong> 🌺</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div>
+      <div class="about-img-box">
+        💄
+        <div class="about-float-tag">
+          <div class="num">Pro</div>
+          <div class="lbl">Beauty<br>Expert</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="pre-title">✦ Hamare Baare Mein ✦</p>
+      <h2><span style="color:var(--deep-pink)">Divya</span> Professional<br>Salon & Academy</h2>
+      <p class="about-sub">Expert Care, Beautiful Results</p>
+      <p class="about-text">
+        Divya Professional Salon & Academy mein aapka swagat hai — jahan aapki sundarta ka khayal rakhna hamara pehla farz hai. Chahe shaadi ho, party ho ya rozmarra ki grooming, hamare trained beauticians hamesha tayaar hain.
+      </p>
+      <p class="about-text">
+        Bridal makeup se lekar facial, bleach, skin treatment, haircut aur waxing tak — sab kuch ek hi jagah. 100% genuine products, saaf-safai aur aapki khushi hamare liye sabse zaroori hai.
+      </p>
+      <ul class="about-points">
+        <li><span class="dot"></span> Expert Bridal Makeup Artist</li>
+        <li><span class="dot"></span> 100% Genuine Premium Products</li>
+        <li><span class="dot"></span> Clean & Hygienic Environment</li>
+        <li><span class="dot"></span> Affordable Prices, Best Results</li>
+        <li><span class="dot"></span> Home Service Available on Request</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header">
+    <span class="section-label">✦ Hamari Services ✦</span>
+    <h2 class="section-title">Hamaari <span class="pink">Beauty</span> <span class="gold">Services</span></h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="services-grid">
+    <!-- BRIDAL MAKEUP CARD - CLICKABLE -->
+    <div class="service-card bridal-special" onclick="openBridalPopup()">
+      <div class="bridal-card-img-wrap">
+        <img src="images/img2.jpg" alt="Bridal Makeup" class="bridal-thumb">
+        <div class="bridal-card-overlay"><span>👁️ Packages Dekhen</span></div>
+      </div>
+      <div class="bridal-card-badge">✨ Special Offer</div>
+      <h3>Bridal Makeup</h3>
+      <p>Shaadi ke khaas din ke liye complete bridal look. <strong style="color:var(--deep-pink)">Click karein!</strong></p>
+      <div class="service-price">
+        <span class="price"><del style="color:#bbb;font-size:0.82rem;font-weight:400;">₹7,000</del> <strong>₹5,000</strong></span>
+        <button onclick="event.stopPropagation();openBridalPopup()" class="book-service-btn">Packages Dekhen</button>
+      </div>
+    </div>
+
+    <!-- BRIDAL POPUP MODAL -->
+    <div class="bridal-popup-overlay" id="bridalPopup" onclick="closeBridalIfOverlay(event)">
+      <div class="bridal-popup">
+        <div class="popup-header">
+          <button class="popup-close" onclick="closeBridalPopup()">✕</button>
+          <h2>&#128104;&#8205;&#10084;&#65039; Bridal Makeup Packages</h2>
+          <p>Aapki shaadi ka sabse khaas din — perfect look ke saath</p>
+        </div>
+        <div class="popup-freebies">
+          <span class="freebie-tag">🎁 FREE: 1 Facial</span>
+          <span class="freebie-tag">🎁 FREE: Haath ka Wax</span>
+          <span class="freebie-tag">💰 Special Price: ₹5,000</span>
+        </div>
+        <div class="popup-packages">
+
+          <!-- PACKAGE 1: ₹5,000 Traditional -->
+          <div class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/img3.jpg" alt="Traditional Bridal Makeup">
+              <div class="pkg-img-label">&#128104;&#8205;&#10084; Traditional Bridal Look</div>
+            </div>
+            <div class="pkg-info">
+              <div class="pkg-name">Traditional Bridal Makeup</div>
+              <div class="pkg-desc">Classic Indian bridal look — bold eyes, red lips, dewy glowing skin. Traditional shaadi ke liye perfect!</div>
+              <div class="pkg-includes">
+                <span class="pkg-tag">Full Face Makeup</span>
+                <span class="pkg-tag">Smoky Eye</span>
+                <span class="pkg-tag">Dupatta Draping</span>
+              </div>
+              <div style="background:linear-gradient(135deg,rgba(232,105,138,0.12),rgba(201,146,63,0.12));border:1px solid rgba(201,146,63,0.35);border-radius:14px;padding:0.7rem 0.9rem;margin-top:0.5rem;">
+                <div style="font-size:0.72rem;font-weight:700;color:var(--dark-gold);letter-spacing:1px;margin-bottom:0.5rem;">🎁 IS PACKAGE MEIN FREE:</div>
+                <div style="display:flex;flex-direction:column;gap:0.35rem;">
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--deep-pink);font-weight:600;">✅ Facial</div>
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--deep-pink);font-weight:600;">✅ Haath ka Wax</div>
+                </div>
+              </div>
+              <div class="pkg-price-row">
+                <div class="pkg-price">&#8377;5,000 <del>&#8377;7,000</del></div>
+                <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Traditional%20Bridal%20Makeup%20%E2%82%B95000%20package%20book%20karna%20hai." target="_blank" class="pkg-book-btn">&#128242; Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PACKAGE 2: ₹7,000 HD Premium -->
+          <div class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/img4.jpg" alt="HD Premium Bridal Makeup">
+              <div class="pkg-img-label">&#10024; HD Premium Bridal Look</div>
+            </div>
+            <div class="pkg-info">
+              <div class="pkg-name">HD Premium Bridal Makeup</div>
+              <div class="pkg-desc">Camera-ready flawless finish — airbrush technique se long-lasting look jo photo aur video mein bhi chamke!</div>
+              <div class="pkg-includes">
+                <span class="pkg-tag">&#10024; Airbrush Foundation</span>
+                <span class="pkg-tag">HD Contouring</span>
+              </div>
+              <div style="background:linear-gradient(135deg,rgba(232,105,138,0.12),rgba(201,146,63,0.12));border:1px solid rgba(201,146,63,0.35);border-radius:14px;padding:0.7rem 0.9rem;margin-top:0.5rem;">
+                <div style="font-size:0.72rem;font-weight:700;color:var(--dark-gold);letter-spacing:1px;margin-bottom:0.5rem;">🎁 IS PACKAGE MEIN FREE:</div>
+                <div style="display:flex;flex-direction:column;gap:0.35rem;">
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--deep-pink);font-weight:600;">✅ Haath aur Pair ka Wax</div>
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--deep-pink);font-weight:600;">✅ Facial</div>
+                  <div style="display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--deep-pink);font-weight:600;">✅ Face ke Baal Remove</div>
+                </div>
+              </div>
+              <div class="pkg-price-row">
+                <div class="pkg-price">&#8377;7,000 <del>&#8377;9,999</del></div>
+                <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20HD%20Premium%20Bridal%20Makeup%20%E2%82%B97000%20package%20book%20karna%20hai." target="_blank" class="pkg-book-btn">&#128242; Book Now</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+          <!-- PACKAGE 3: PLATINUM ₹8,000 with SLIDER -->
+          <div class="pkg-card" style="border:2px solid rgba(201,146,63,0.5);box-shadow:0 8px 30px rgba(201,146,63,0.2);">
+            <div class="pkg-slider-wrap" id="slider3">
+              <div class="pkg-slider-track" id="track3">
+                <div class="pkg-slide"><img src="images/img5.jpg" alt="Platinum Look 1"></div>
+                <div class="pkg-slide"><img src="images/img6.jpg" alt="Platinum Look 2"></div>
+                <div class="pkg-slide"><img src="images/img7.png" alt="Platinum Look 3"></div>
+                <div class="pkg-slide"><img src="images/img8.jpg" alt="Platinum Look 4"></div>
+              </div>
+              <button class="slider-btn prev" onclick="slideMove('track3','dots3',-1)">&#8249;</button>
+              <button class="slider-btn next" onclick="slideMove('track3','dots3',1)">&#8250;</button>
+              <div class="pkg-img-label-slider">&#10024; Swipe karein — aur looks dekhen</div>
+              <div class="slider-dots" id="dots3">
+                <button class="slider-dot active" onclick="slideTo('track3','dots3',0)"></button>
+                <button class="slider-dot" onclick="slideTo('track3','dots3',1)"></button>
+                <button class="slider-dot" onclick="slideTo('track3','dots3',2)"></button>
+                <button class="slider-dot" onclick="slideTo('track3','dots3',3)"></button>
+              </div>
+            </div>
+            <div class="pkg-info">
+              <div>
+                <span class="platinum-badge">&#9733; Platinum Package</span>
+                <span class="off-badge">50% OFF</span>
+              </div>
+              <div class="pkg-name" style="font-size:1.25rem;">Complete Bridal Platinum Makeup</div>
+              <div class="pkg-desc">Hamaara sabse khaas package — poora bridal experience ek hi jagah. Shaadi ke har moment ko unforgettable banayein!</div>
+              <div class="pkg-includes">
+                <span class="pkg-tag">Full Bridal Makeup</span>
+                <span class="pkg-tag">HD Airbrush</span>
+                <span class="pkg-tag">Hair Styling</span>
+                <span class="pkg-tag">Dupatta Draping</span>
+              </div>
+              <div class="pkg3-free-box">
+                <div class="pkg3-free-title">&#127873; Is Package Mein FREE Milega:</div>
+                <div class="pkg3-free-item">Haath aur Pair ka Wax (Full)</div>
+                <div class="pkg3-free-item">Facial (3 Baar FREE)</div>
+                <div class="pkg3-free-item">Face ke Baal Remove</div>
+                <div class="pkg3-free-item">Eyebrow Threading</div>
+                <div class="pkg3-free-item">Bleach</div>
+                <div class="pkg3-free-item">D-Tan Treatment</div>
+              </div>
+              <div class="pkg-price-row">
+                <div class="pkg-price">&#8377;8,000 <del style="font-size:0.9rem;">&#8377;14,999</del></div>
+                <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Platinum%20Complete%20Bridal%20Package%20%E2%82%B98000%20book%20karna%20hai." target="_blank" class="pkg-book-btn" style="background:linear-gradient(135deg,#c9923f,#f0d080,#c9923f);color:#2a1a1f;font-weight:800;">&#9733; Book Now</a>
+              </div>
+            </div>
+          </div>
+        <div class="popup-footer">
+          <p>📸 Aur real photos dekhne ke liye ya custom package discuss karne ke liye WhatsApp karein</p>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Bridal%20Makeup%20package%20ke%20baare%20mein%20baat%20karni%20thi." target="_blank" class="popup-wa-btn">
+            <i class="fab fa-whatsapp"></i> WhatsApp par Baat Karein
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="service-card bridal-special" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);cursor:default;">
+      <div class="bridal-card-img-wrap" style="height:620px;">
+        <img src="images/img9.jpg" alt="Party & Occasion Makeup" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;">
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(20,8,12,0.85),transparent);padding:1.5rem 1.4rem 0.8rem;">
+          <span style="background:linear-gradient(135deg,var(--pink),var(--gold));color:white;font-size:0.68rem;font-weight:800;padding:0.2rem 0.8rem;border-radius:12px;letter-spacing:1px;text-transform:uppercase;">✨ Special Offer</span>
+        </div>
+      </div>
+      <div style="padding:1.2rem 1.4rem 1.4rem;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:0.4rem;">Party &amp; Occasion Makeup</h3>
+        <p style="font-size:0.82rem;color:#9a7080;line-height:1.6;margin-bottom:0.9rem;">Engagement, birthday, anniversary ya koi bhi khaas function — stunning aur long-lasting glamorous look jo aapko crowd mein sabse alag dikhaye!</p>
+        <div class="service-price">
+          <span class="price"><del style="color:#bbb;font-size:0.82rem;font-weight:400;">&#8377;1,999</del>&nbsp;<strong>&#8377;1,499</strong></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Party%20Makeup%20%E2%82%B91499%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="service-card" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);">
+      <div style="position:relative;height:620px;overflow:hidden;background:#1a0a0f;width:100%;">
+        <div id="fcTrack" style="display:flex;width:100%;height:100%;transition:transform 0.5s cubic-bezier(0.4,0,0.2,1);">
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img10.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,#e8856a,#c9923f);color:white;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">🧖 Basic 1/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Basic Facial / Cleanup</h4>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹150–₹250</span>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Cleansing</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Moisturizing</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img11.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,var(--pink),var(--gold));color:white;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">✨ Standard 2/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Standard Facial</h4>
+              <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹300–₹500</span>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">D-Tan</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Face Mask</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img12.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,#c9923f,#f0d080);color:#2a1a1f;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">⭐ Premium 3/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Premium Gold Facial</h4>
+              <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹600–₹900</span>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Gold</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Anti-Aging</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="data:image/webp;base64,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" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,#5da85d,#3d8b3d);color:white;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">🌿 Fruit 4/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Fruit Facial</h4>
+              <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹400–₹600</span>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Natural</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Hydrating</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img13.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,#9b59b6,#6c3483);color:white;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">💜 Glow 5/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Brightening Glow Facial</h4>
+              <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹500–₹700</span>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Vitamin C</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Brightening</span>
+              </div>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img14.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.6rem 1.4rem 1rem;">
+              <span style="background:linear-gradient(135deg,#e8453c,#c0392b);color:white;font-size:0.65rem;font-weight:800;padding:0.18rem 0.7rem;border-radius:10px;letter-spacing:1px;text-transform:uppercase;">❤️ Luxury 6/6</span>
+              <h4 style="font-family:'Playfair Display',serif;color:white;font-size:1.15rem;margin:0.4rem 0 0.15rem;">Anti-Aging Luxury Facial</h4>
+              <span style="color:var(--gold);font-size:1.1rem;font-weight:700;">₹800–₹1,200</span>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:0.5rem;">
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Collagen</span>
+                <span style="background:rgba(255,255,255,0.15);color:white;font-size:0.65rem;padding:0.15rem 0.5rem;border-radius:8px;">Wrinkle Care</span>
+              </div>
+            </div>
+          
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img15.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:#ff9800;color:white;font-size:0.6rem;font-weight:800;padding:0.15rem 0.6rem;border-radius:8px;">🧖 Papaya 7/9</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Papaya Facial</h4>
+              <span style="color:var(--gold);font-weight:700;">₹400</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img16.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:#2196f3;color:white;font-size:0.6rem;font-weight:800;padding:0.15rem 0.6rem;border-radius:8px;">💧 Hydra 8/9</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Hydra Facial</h4>
+              <span style="color:var(--gold);font-weight:700;">₹999</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img17.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--gold);color:#2a1a1f;font-size:0.6rem;font-weight:800;padding:0.15rem 0.6rem;border-radius:8px;">✨ Gold 9/9</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Gold Facial Mask</h4>
+              <span style="color:var(--gold);font-weight:700;">₹1,499</span>
+            </div>
+          </div>
+</div>
+        </div>
+        <button onclick="fcMove(-1)" style="position:absolute;top:50%;left:10px;transform:translateY(-50%);background:rgba(255,255,255,0.18);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,0.35);color:white;width:40px;height:40px;border-radius:50%;font-size:1.3rem;cursor:pointer;z-index:10;">‹</button>
+        <button onclick="fcMove(1)" style="position:absolute;top:50%;right:10px;transform:translateY(-50%);background:rgba(255,255,255,0.18);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,0.35);color:white;width:40px;height:40px;border-radius:50%;font-size:1.3rem;cursor:pointer;z-index:10;">›</button>
+      </div>
+      <div style="display:flex;justify-content:center;gap:6px;padding:0.7rem;background:white;" id="fcDots">
+        <button class="slider-dot active" onclick="fcGoTo(0)" style="width:8px;height:8px;border-radius:50%;background:var(--pink);border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(1)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(2)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(3)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(4)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(5)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(6)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(7)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+        <button class="slider-dot" onclick="fcGoTo(8)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;cursor:pointer;"></button>
+      </div>
+      <div style="padding:0.8rem 1.4rem 1.2rem;background:white;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.3rem;">Facial Treatments</h3>
+        <p style="font-size:0.78rem;color:#9a7080;margin-bottom:0.8rem;">6 facial types available — ₹150 se shuru!</p>
+        <div class="service-price" style="padding:0;">
+          <span class="price"><strong>₹150</strong> <span style="font-size:0.75rem;color:#9a7080;">se shuru</span></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Facial%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+
+
+        <div class="service-card" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);">
+      <div style="position:relative;height:620px;overflow:hidden;background:#1a0a0f;width:100%;">
+        <div id="hcTrack" style="display:flex;width:100%;height:100%;transition:transform 0.5s;">
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img18.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 1/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Multi Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹250</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img19.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 2/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Three Step Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹200</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img20.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 3/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">V Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹50</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img21.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 4/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">U Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹50</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img22.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 5/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Sharp Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹150</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img23.png" style="width:100%;height:100%;object-fit:cover;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✂️ 6/6</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Straight Cut</h4>
+              <span style="color:var(--gold);font-weight:700;">₹30</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="hcMove(-1)" style="position:absolute;top:50%;left:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">‹</button>
+        <button onclick="hcMove(1)" style="position:absolute;top:50%;right:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">›</button>
+      </div>
+      <div style="display:flex;justify-content:center;gap:6px;padding:0.7rem;background:white;" id="hcDots">
+        <button class="slider-dot active" onclick="hcGoTo(0)" style="width:8px;height:8px;border-radius:50%;background:var(--pink);border:none;"></button>
+        <button class="slider-dot" onclick="hcGoTo(1)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="hcGoTo(2)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="hcGoTo(3)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="hcGoTo(4)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="hcGoTo(5)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+      </div>
+      <div style="padding:0.8rem 1.4rem 1.2rem;background:white;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.3rem;">Haircut &amp; Styling</h3>
+        <p style="font-size:0.78rem;color:#9a7080;margin-bottom:0.8rem;">6 styles — ₹30 se shuru!</p>
+        <div class="service-price" style="padding:0;">
+          <span class="price"><strong>₹30</strong> <span style="font-size:0.75rem;">se shuru</span></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Haircut%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+        <div class="service-card" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);">
+      <div style="position:relative;height:620px;overflow:hidden;background:#1a0a0f;width:100%;">
+        <div id="waxTrack" style="display:flex;width:100%;height:100%;transition:transform 0.5s;">
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img24.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Hand Waxing">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">🌿 1/3</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Hand Waxing</h4>
+              <span style="color:var(--gold);font-weight:700;">₹300</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img25.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Leg Waxing">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">🌿 2/3</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Leg Waxing</h4>
+              <span style="color:var(--gold);font-weight:700;">₹500</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img26.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Hand and Leg Both Waxing">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">🌿 3/3</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Hand + Leg Both Waxing</h4>
+              <span style="color:var(--gold);font-weight:700;">₹800</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="waxMove(-1)" style="position:absolute;top:50%;left:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">‹</button>
+        <button onclick="waxMove(1)" style="position:absolute;top:50%;right:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">›</button>
+      </div>
+      <div style="display:flex;justify-content:center;gap:6px;padding:0.7rem;background:white;" id="waxDots">
+        <button class="slider-dot active" onclick="waxGoTo(0)" style="width:8px;height:8px;border-radius:50%;background:var(--pink);border:none;"></button>
+        <button class="slider-dot" onclick="waxGoTo(1)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="waxGoTo(2)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+      </div>
+      <div style="padding:0.8rem 1.4rem 1.2rem;background:white;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.3rem;">Waxing</h3>
+        <p style="font-size:0.78rem;color:#9a7080;margin-bottom:0.8rem;">Full body waxing, Rica wax, chocolate wax — ₹300 se shuru!</p>
+        <div class="service-price" style="padding:0;">
+          <span class="price"><strong>₹300</strong> <span style="font-size:0.75rem;color:#9a7080;">se shuru</span></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Waxing%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="service-card" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);">
+      <div style="position:relative;height:620px;overflow:hidden;background:#1a0a0f;width:100%;">
+        <img src="images/img27.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Eyebrow Threading">
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+          <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">👁️ Threading</span>
+          <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Eyebrow Threading</h4>
+          <span style="color:var(--gold);font-weight:700;">₹30 - ₹50</span>
+        </div>
+      </div>
+      <div style="padding:0.8rem 1.4rem 1.2rem;background:white;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.3rem;">Eyebrow Threading</h3>
+        <p style="font-size:0.78rem;color:#9a7080;margin-bottom:0.8rem;">Perfect eyebrow shaping, threading, tinting — clean aur defined brows ke liye quick aur painless service.</p>
+        <div class="service-price" style="padding:0;">
+          <span class="price"><strong>₹30 - ₹50</strong></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Eyebrow%20Threading%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="service-card" style="padding:0;overflow:hidden;border:2px solid rgba(201,146,63,0.35);">
+      <div style="position:relative;height:620px;overflow:hidden;background:#1a0a0f;width:100%;">
+        <div id="htTrack" style="display:flex;width:100%;height:100%;transition:transform 0.5s;">
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img28.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Keratin Treatment">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✨ Permanent</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Keratin</h4>
+              <span style="color:var(--gold);font-weight:700;">₹4,000</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img29.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Kera-Rebonding Treatment">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✨ Permanent</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Kera-Rebonding</h4>
+              <span style="color:var(--gold);font-weight:700;">₹5,000</span>
+            </div>
+          </div>
+          <div style="flex:0 0 100%;min-width:0;width:100%;height:100%;position:relative;overflow:hidden;">
+            <img src="images/img30.jpg" style="width:100%;height:100%;object-fit:cover;" alt="Smoothening Treatment">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(10,4,8,0.92),transparent);padding:1.4rem;">
+              <span style="background:var(--pink);color:white;font-size:0.6rem;padding:0.15rem 0.6rem;border-radius:8px;">✨ Permanent</span>
+              <h4 style="color:white;font-size:1rem;margin:0.3rem 0;">Smoothening</h4>
+              <span style="color:var(--gold);font-weight:700;">₹7,000</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="htMove(-1)" style="position:absolute;top:50%;left:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">‹</button>
+        <button onclick="htMove(1)" style="position:absolute;top:50%;right:10px;background:rgba(255,255,255,0.18);border:none;color:white;width:40px;height:40px;border-radius:50%;cursor:pointer;">›</button>
+      </div>
+      <div style="display:flex;justify-content:center;gap:6px;padding:0.7rem;background:white;" id="htDots">
+        <button class="slider-dot active" onclick="htGoTo(0)" style="width:8px;height:8px;border-radius:50%;background:var(--pink);border:none;"></button>
+        <button class="slider-dot" onclick="htGoTo(1)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+        <button class="slider-dot" onclick="htGoTo(2)" style="width:8px;height:8px;border-radius:50%;background:#ddd;border:none;"></button>
+      </div>
+      <div style="padding:0.8rem 1.4rem 1.2rem;background:white;">
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:0.3rem;">Hair Treatments</h3>
+        <p style="font-size:0.78rem;color:#9a7080;margin-bottom:0.8rem;">Keratin, Kera-Rebonding, Smoothening — permanent silky smooth hair ke liye!</p>
+        <div class="service-price" style="padding:0;">
+          <span class="price"><strong>₹4,000</strong> <span style="font-size:0.75rem;color:#9a7080;">se shuru</span></span>
+          <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Hair%20Treatment%20book%20karna%20hai." target="_blank" class="book-service-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<!-- ACHIEVEMENT SECTION -->
+<section class="achievement-section" id="achievements">
+  <div class="section-header">
+    <span class="section-label">&#9670; Hamari Uplabdhiyaan &#9670;</span>
+    <h2 class="section-title">Awards &amp; <span class="gold">Achievements</span></h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="ach-slider-outer">
+    <div class="ach-slider-wrap">
+      <div class="ach-track" id="achTrack">
+
+        <div class="ach-slide">
+          <img src="images/img31.jpg" alt="IGF Certificate Award">
+          <div class="ach-caption">
+            <span class="ach-caption-badge">&#127942; IGF Award</span>
+            <h3>Indian Glamours Festival Certificate</h3>
+            <p>RG Films Productions dwara sammanit — professional excellence award</p>
+          </div>
+        </div>
+
+        <div class="ach-slide">
+          <img src="images/img32.jpg" alt="Beauty Brand Collaboration">
+          <div class="ach-caption">
+            <span class="ach-caption-badge">&#10024; Collaboration</span>
+            <h3>Professional Beauty Brand Partnership</h3>
+            <p>Top beauty brands ke saath collaboration — premium products aur training</p>
+          </div>
+        </div>
+
+        <div class="ach-slide">
+          <img src="images/img33.jpg" alt="Salon Grand Opening">
+          <div class="ach-caption">
+            <span class="ach-caption-badge">&#127881; Grand Opening</span>
+            <h3>Salon &amp; Academy Grand Launch</h3>
+            <p>Divya Professional Salon &amp; Academy ka shubh aarambh — khushiyon ke saath</p>
+          </div>
+        </div>
+
+        <div class="ach-slide">
+          <img src="images/img34.jpg" alt="Excellence Award">
+          <div class="ach-caption">
+            <span class="ach-caption-badge">&#127941; Excellence Award</span>
+            <h3>Best Beauty Professional Award</h3>
+            <p>RG Films Productions dwara Best Beautician ka prestigious award</p>
+          </div>
+        </div>
+
+        <div class="ach-slide">
+          <img src="images/img35.jpg" alt="Beauty Exhibition">
+          <div class="ach-caption">
+            <span class="ach-caption-badge">&#127970; Exhibition</span>
+            <h3>Beauty &amp; Wellness Exhibition</h3>
+            <p>National beauty exhibition mein Divya Salon ka representation</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="ach-btn prev" onclick="achMove(-1)">&#8249;</button>
+    <button class="ach-btn next" onclick="achMove(1)">&#8250;</button>
+  </div>
+
+  <div class="ach-dots" id="achDots">
+    <button class="ach-dot active" onclick="achGoTo(0)"></button>
+    <button class="ach-dot" onclick="achGoTo(1)"></button>
+    <button class="ach-dot" onclick="achGoTo(2)"></button>
+    <button class="ach-dot" onclick="achGoTo(3)"></button>
+    <button class="ach-dot" onclick="achGoTo(4)"></button>
+  </div>
+  <div class="ach-counter" id="achCounter">1 / 5</div>
+
+  <div class="ach-stats">
+    <div class="ach-stat"><span class="ach-stat-num">5+</span><span class="ach-stat-label">Awards &amp; Certificates</span></div>
+    <div class="ach-stat"><span class="ach-stat-num">500+</span><span class="ach-stat-label">Happy Clients</span></div>
+    <div class="ach-stat"><span class="ach-stat-num">10+</span><span class="ach-stat-label">Years Experience</span></div>
+    <div class="ach-stat"><span class="ach-stat-num">100%</span><span class="ach-stat-label">Client Satisfaction</span></div>
+  </div>
+</section>
+
+
+<section id="gallery">
+  <div class="section-header">
+    <span class="section-label">✦ Hamara Kaam ✦</span>
+    <h2 class="section-title">Hamaari <span class="gold">Transformations</span></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <div class="gallery-placeholder"><span class="g-icon">👰</span><p>Bridal Makeup</p></div>
+      <div class="gallery-overlay"><span>Bridal Look</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder"><span class="g-icon">💋</span><p>Party Glam</p></div>
+      <div class="gallery-overlay"><span>Party Makeup</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder"><span class="g-icon">🧖</span><p>Facial Glow</p></div>
+      <div class="gallery-overlay"><span>Facial</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder"><span class="g-icon">💇</span><p>Hair Styling</p></div>
+      <div class="gallery-overlay"><span>Haircut</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder"><span class="g-icon">✨</span><p>Skin Glow</p></div>
+      <div class="gallery-overlay"><span>Skin Treatment</span></div>
+    </div>
+  </div>
+  <p style="text-align:center; margin-top:2rem; color:#9a8090; font-size:0.85rem; font-style:italic;">
+    📸 Real photos WhatsApp par bhejein — gallery update kar denge!
+  </p>
+</section>
+
+<!-- OFFERS -->
+<section id="offers">
+  <div class="section-header">
+    <span class="section-label">✦ Special Deals ✦</span>
+    <h2 class="section-title">Khaas <span class="pink">Offers</span> Aur <span class="gold">Packages</span></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="offers-grid">
+    <div class="offer-card">
+      <span class="badge">🔥 Best Seller</span>
+      <div class="offer-icon">👰</div>
+      <h3>Bridal Special Package</h3>
+      <p>Bridal makeup + Hair styling + Facial + Bleach + Eyebrow — shaadi ke liye complete package!</p>
+      <div class="offer-price">₹5,500 <span>₹8,000</span></div>
+    </div>
+    <div class="offer-card">
+      <span class="badge">💫 Popular</span>
+      <div class="offer-icon">✨</div>
+      <h3>Glow Package</h3>
+      <p>Facial + Bleach + Eyebrow Threading + Upper Lip — ekdum chamakti skin sirf ek visit mein!</p>
+      <div class="offer-price">₹599 <span>₹900</span></div>
+    </div>
+    <div class="offer-card">
+      <span class="badge">🎁 New Client</span>
+      <div class="offer-icon">🌺</div>
+      <h3>Pehli Baar Offer</h3>
+      <p>Pehli baar aaiye aur kisi bhi service par 20% discount paaiye — hamara experience karein!</p>
+      <div class="offer-price">20% OFF</div>
+    </div>
+    <div class="offer-card">
+      <span class="badge">💇 Complete Care</span>
+      <div class="offer-icon">💆</div>
+      <h3>Full Beauty Package</h3>
+      <p>Waxing + Facial + Bleach + Threading + Skin Treatment — ek hi visit mein complete beauty care!</p>
+      <div class="offer-price">₹999 <span>₹1,600</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="section-header">
+    <span class="section-label">✦ Appointment ✦</span>
+    <h2 class="section-title">Apna <span style="color:var(--light-gold)">Appointment</span> Book Karein</h2>
+    <div class="section-divider"></div>
+    <p style="color:rgba(255,255,255,0.6); margin-top:0.8rem; font-size:0.9rem;">Abhi book karein — apna preferred time secure karein</p>
+  </div>
+  <div class="booking-container">
+    <div id="bookingForm">
+      <div class="form-grid">
+        <div class="form-group">
+          <label>👤 Aapka Naam *</label>
+          <input type="text" id="clientName" placeholder="Full name likhein">
+        </div>
+        <div class="form-group">
+          <label>📱 Phone Number *</label>
+          <input type="tel" id="clientPhone" placeholder="+91 XXXXX XXXXX">
+        </div>
+        <div class="form-group form-full">
+          <label>💄 Service Select Karein *</label>
+          <select id="serviceSelect">
+            <option value="">— Service chunein —</option>
+            <option>Bridal Makeup</option>
+            <option>Party / Occasion Makeup</option>
+            <option>Facial</option>
+            <option>Bleach (Face / Full Body)</option>
+            <option>Skin Treatment</option>
+            <option>Haircut & Styling</option>
+            <option>Hair Color & Treatment</option>
+            <option>Waxing</option>
+            <option>Eyebrow Threading</option>
+            <option>Bridal Special Package</option>
+            <option>Glow Package</option>
+            <option>Full Beauty Package</option>
+            <option>Other Service</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>📅 Date *</label>
+          <input type="date" id="bookingDate">
+        </div>
+        <div class="form-group">
+          <label>🕐 Time *</label>
+          <select id="bookingTime">
+            <option value="">— Time chunein —</option>
+            <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+            <option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option>
+            <option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option>
+            <option>6:00 PM</option><option>7:00 PM</option>
+          </select>
+        </div>
+        <div class="form-group form-full">
+          <label>📝 Special Request (Optional)</label>
+          <textarea id="specialReq" placeholder="Koi khaas request ya look ka description..."></textarea>
+        </div>
+      </div>
+      <button class="submit-btn" onclick="submitBooking()">
+        <i class="fab fa-whatsapp"></i> WhatsApp par Confirm Karein
+      </button>
+      <p class="booking-note">
+        <i class="fas fa-info-circle"></i>
+        Booking ke baad WhatsApp confirmation milegi — Call: 95174 29173
+      </p>
+    </div>
+    <div class="booking-success" id="bookingSuccess">
+      <div class="success-icon">🌺</div>
+      <h3>Booking Ho Gayi!</h3>
+      <p id="successMsg"></p>
+      <button class="submit-btn" onclick="resetBooking()" style="margin-top:1.5rem; max-width:280px; margin-left:auto; margin-right:auto;">
+        Naya Appointment Book Karein
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-header">
+    <span class="section-label">✦ Client Reviews ✦</span>
+    <h2 class="section-title">Hamari <span class="pink">Happy</span> <span class="gold">Clients</span></h2>
+    <div class="section-divider"></div>
+  </div>
+  <!-- REVIEW SUMMARY BAR -->
+  <div class="review-summary">
+    <div class="review-avg-block">
+      <div class="review-avg-num" id="avgNum">5.0</div>
+      <div class="review-avg-stars" id="avgStars">★★★★★</div>
+      <div class="review-avg-label">Average Rating</div>
+    </div>
+    <div class="review-bars">
+      <div class="review-bar-row"><span class="review-bar-label">5 ★</span><div class="review-bar-track"><div class="review-bar-fill" id="bar5" style="width:100%"></div></div><span class="review-bar-count" id="cnt5">3</span></div>
+      <div class="review-bar-row"><span class="review-bar-label">4 ★</span><div class="review-bar-track"><div class="review-bar-fill" id="bar4" style="width:0%"></div></div><span class="review-bar-count" id="cnt4">0</span></div>
+      <div class="review-bar-row"><span class="review-bar-label">3 ★</span><div class="review-bar-track"><div class="review-bar-fill" id="bar3" style="width:0%"></div></div><span class="review-bar-count" id="cnt3">0</span></div>
+      <div class="review-bar-row"><span class="review-bar-label">2 ★</span><div class="review-bar-track"><div class="review-bar-fill" id="bar2" style="width:0%"></div></div><span class="review-bar-count" id="cnt2">0</span></div>
+      <div class="review-bar-row"><span class="review-bar-label">1 ★</span><div class="review-bar-track"><div class="review-bar-fill" id="bar1" style="width:0%"></div></div><span class="review-bar-count" id="cnt1">0</span></div>
+    </div>
+    <div class="review-total-block">
+      <div class="review-total-num" id="totalCount">3</div>
+      <div class="review-total-label">Total Reviews</div>
+    </div>
+  </div>
+
+  <!-- REVIEWS LIST (JS renders here) -->
+  <div class="reviews-container">
+    <div class="new-reviews-list" id="reviewsContainer"></div>
+    <button class="load-more-btn hidden" id="loadMoreBtn" onclick="toggleLoadMore()">&#9660; Aur Reviews Dekhen</button>
+  </div>
+
+  <!-- CUSTOMER REVIEW FORM -->
+  <div class="review-form-wrap" style="margin-top:3rem;">
+    <h3 class="review-form-title">&#11088; Apna Review Likhein</h3>
+    <p class="review-form-sub">Aapka experience share karein — doosri clients ki madad karein!</p>
+
+    <!-- Star Rating -->
+    <div class="star-selector" id="starSelector">
+      <button class="star-btn" data-val="1" onclick="setStars(1)">&#9733;</button>
+      <button class="star-btn" data-val="2" onclick="setStars(2)">&#9733;</button>
+      <button class="star-btn" data-val="3" onclick="setStars(3)">&#9733;</button>
+      <button class="star-btn" data-val="4" onclick="setStars(4)">&#9733;</button>
+      <button class="star-btn" data-val="5" onclick="setStars(5)">&#9733;</button>
+    </div>
+
+    <input type="text" class="review-name-input" id="reviewName" placeholder="Aapka naam likhein..." maxlength="40">
+
+    <select class="review-service-select" id="reviewService">
+      <option value="" disabled selected>Kaun si service li? (Select karein)</option>
+      <option>Bridal Makeup</option>
+      <option>Party &amp; Occasion Makeup</option>
+      <option>Facial</option>
+      <option>Bleach</option>
+      <option>Skin Treatment</option>
+      <option>Haircut &amp; Styling</option>
+      <option>Hair Color &amp; Treatment</option>
+      <option>Waxing</option>
+      <option>Eyebrow Threading</option>
+      <option>Mehendi</option>
+    </select>
+
+    <textarea class="review-text-input" id="reviewText" placeholder="Aapka experience likhein... (kam se kam 10 characters)" maxlength="300"></textarea>
+
+    <button class="review-submit-btn" onclick="submitReview()">
+      &#10003; Review Submit Karein
+    </button>
+
+    <div class="review-success-msg" id="reviewSuccess">
+      &#127881; Shukriya! Aapka review add ho gaya hai!
+    </div>
+  </div>
+
+
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment">
+  <div class="section-header">
+    <span class="section-label">✦ Payment ✦</span>
+    <h2 class="section-title">Easy <span class="gold">Payment</span> Options</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="payment-container">
+    <p style="color:#9a7080; margin-bottom:0.5rem;">Aasaan aur safe payment — Cash bhi accepted!</p>
+    <div class="payment-cards">
+      <div class="payment-method"><span class="pay-icon">📱</span><span>PhonePe</span></div>
+      <div class="payment-method"><span class="pay-icon">💳</span><span>Google Pay</span></div>
+      <div class="payment-method"><span class="pay-icon">🏦</span><span>Paytm</span></div>
+      <div class="payment-method"><span class="pay-icon">💵</span><span>Cash</span></div>
+    </div>
+    <div class="upi-box">
+      <p>💳 UPI ID se direct payment karein:</p>
+      <div class="upi-id">📞 9517429173 @upi</div>
+      <p style="font-size:0.78rem; color:#bba; margin-top:0.5rem;">Ya phone number se bhi pay kar sakte hain</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-label">✦ Contact ✦</span>
+    <h2 class="section-title">Humse <span class="pink">Miliye</span></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-store"></i></div>
+        <div><h4>Parlour</h4><p>Divya Professional Salon & Academy</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div><h4>Phone</h4><a href="tel:09517429173">95174 29173</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <div><h4>WhatsApp</h4><a href="https://wa.me/919517429173" target="_blank">95174 29173 — Message Karein</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-spa"></i></div>
+        <div><h4>Services</h4><p>Bridal Makeup · Facial · Bleach · Skin Treatment · Haircut · Waxing</p></div>
+      </div>
+    </div>
+    <a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Mujhe%20appointment%20book%20karni%20hai." 
+       target="_blank" class="map-placeholder">
+      <i class="fab fa-whatsapp" style="color:#25D366;"></i>
+      <p>WhatsApp par seedha message karein aur apna appointment book karein</p>
+      <span>Click karein — WhatsApp par baat karein →</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="brand-name">🌺 Divya Professional Salon & Academy</div>
+      <span class="brand-sub">Professional Salon & Academy</span>
+      <p>Bridal Makeup, Facial, Bleach, Skin Treatment, Haircut aur Waxing — sab expert haathon se. Aapki sundarta ka khayal rakhna hamara farz hai. Call: 95174 29173</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:09517429173">📞 95174 29173</a></li>
+        <li><a href="https://wa.me/919517429173">💬 WhatsApp</a></li>
+        <li><a href="#services">👰 Bridal Makeup</a></li>
+        <li><a href="#services">🧖 Facial & Bleach</a></li>
+        <li><a href="#offers">🎁 Special Offers</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Divya Professional Salon & Academy. All rights reserved.</p>
+    <p>Made with <span class="heart">❤️</span> for beautiful you</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/919517429173?text=Namaste%20Divya%20ji!%20Mujhe%20appointment%20book%20karni%20hai." 
+   target="_blank" class="whatsapp-btn">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  document.getElementById('hamburger').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').style.boxShadow = window.scrollY > 50
+      ? '0 4px 30px rgba(201,75,109,0.18)' : '0 2px 20px rgba(201,75,109,0.1)';
+  });
+  document.getElementById('bookingDate').min = new Date().toISOString().split('T')[0];
+
+  function submitBooking() {
+    const name = document.getElementById('clientName').value.trim();
+    const phone = document.getElementById('clientPhone').value.trim();
+    const service = document.getElementById('serviceSelect').value;
+    const date = document.getElementById('bookingDate').value;
+    const time = document.getElementById('bookingTime').value;
+    const req = document.getElementById('specialReq').value.trim();
+    if (!name || !phone || !service || !date || !time) {
+      alert('⚠️ Kripya saari zaruri details fill karein!'); return;
+    }
+    const msg = `🌺 *New Appointment — Divya Professional Salon & Academy*\n\n👤 *Naam:* ${name}\n📱 *Phone:* ${phone}\n💄 *Service:* ${service}\n📅 *Date:* ${date}\n🕐 *Time:* ${time}${req ? '\n📝 *Request:* ' + req : ''}`;
+    window.open(`https://wa.me/919517429173?text=${encodeURIComponent(msg)}`, '_blank');
+    document.getElementById('bookingForm').style.display = 'none';
+    document.getElementById('bookingSuccess').style.display = 'block';
+    document.getElementById('successMsg').textContent = `${name} ji, aapki ${service} booking ${date} ko ${time} ke liye confirm ho gayi! WhatsApp par confirmation milegi.`;
+  }
+
+  function resetBooking() {
+    document.getElementById('bookingForm').style.display = 'block';
+    document.getElementById('bookingSuccess').style.display = 'none';
+    ['clientName','clientPhone','specialReq'].forEach(id => document.getElementById(id).value = '');
+    ['serviceSelect','bookingDate','bookingTime'].forEach(id => document.getElementById(id).value = '');
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+        entry.target.style.opacity = '1';
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.service-card, .offer-card, .review-card, .contact-item').forEach(el => {
+    el.style.opacity = '0'; observer.observe(el);
+  });
+
+  function openBridalPopup() {
+    document.getElementById('bridalPopup').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeBridalPopup() {
+    document.getElementById('bridalPopup').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function closeBridalIfOverlay(e) {
+    if (e.target === document.getElementById('bridalPopup')) closeBridalPopup();
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeBridalPopup();
+  });
+
+
+  // Slider logic
+  const sliderState = {};
+  function slideMove(trackId, dotsId, dir) {
+    if (!sliderState[trackId]) sliderState[trackId] = 0;
+    const track = document.getElementById(trackId);
+    const total = track.children.length;
+    sliderState[trackId] = (sliderState[trackId] + dir + total) % total;
+    track.style.transform = 'translateX(-' + (sliderState[trackId] * 100) + '%)';
+    updateDots(dotsId, sliderState[trackId]);
+  }
+  function slideTo(trackId, dotsId, idx) {
+    sliderState[trackId] = idx;
+    document.getElementById(trackId).style.transform = 'translateX(-' + (idx * 100) + '%)';
+    updateDots(dotsId, idx);
+  }
+  function updateDots(dotsId, active) {
+    document.getElementById(dotsId).querySelectorAll('.slider-dot').forEach((d,i) => {
+      d.classList.toggle('active', i === active);
+    });
+  }
+  // Touch swipe support
+  document.querySelectorAll('.pkg-slider-wrap').forEach(wrap => {
+    let startX = 0;
+    wrap.addEventListener('touchstart', e => startX = e.touches[0].clientX, {passive:true});
+    wrap.addEventListener('touchend', e => {
+      const diff = startX - e.changedTouches[0].clientX;
+      const track = wrap.querySelector('.pkg-slider-track');
+      const dots = wrap.querySelector('.slider-dots');
+      if (Math.abs(diff) > 40) slideMove(track.id, dots.id, diff > 0 ? 1 : -1);
+    });
+  });
+
+
+  // ===== REVIEW SYSTEM =====
+  let selectedStars = 0;
+  let allReviews = [
+    { stars: 5, name: 'Sona Devi',   service: 'Bridal Makeup',   text: 'Bridal makeup ekdum waise hi hua jaise maine socha tha! Sab guests ne tarif ki. Divya ji ka haath bahut accha hai — Highly recommend karte hain!' },
+    { stars: 5, name: 'Meena Yadav', service: 'Facial & Bleach', text: 'Facial aur bleach ke baad meri skin ekdum glowing ho gayi! Products genuine hain aur result bhi bahut accha tha. Ab har mahine yahan aaungi!' },
+    { stars: 5, name: 'Anita Gupta', service: 'Haircut',         text: 'Haircut bilkul perfect tha! Reference photo exactly match kiya. Didi ka kaam bahut clean aur professional hai. Reasonable price bhi hai. Best parlour!' }
+  ];
+  const SHOW_COUNT = 3;
+  let showingAll = false;
+
+  function buildStarsHtml(n) {
+    return '★'.repeat(n) + '☆'.repeat(5 - n);
+  }
+
+  function renderReviews() {
+    const container = document.getElementById('reviewsContainer');
+    if (!container) return;
+    container.innerHTML = '';
+    const toShow = showingAll ? allReviews : allReviews.slice(0, SHOW_COUNT);
+    toShow.forEach(r => {
+      const card = document.createElement('div');
+      card.className = 'new-review-card';
+      card.innerHTML = `
+        <div class="new-review-stars">${buildStarsHtml(r.stars)}</div>
+        <p class="new-review-text">${r.text}</p>
+        <div class="new-reviewer">
+          <div class="new-reviewer-avatar">${r.name.charAt(0)}</div>
+          <div class="new-reviewer-info"><h4>${r.name}</h4><span>${r.service} Client</span></div>
+        </div>`;
+      container.appendChild(card);
+    });
+    updateLoadMoreBtn();
+    updateSummary();
+  }
+
+  function updateLoadMoreBtn() {
+    const btn = document.getElementById('loadMoreBtn');
+    if (!btn) return;
+    if (allReviews.length <= SHOW_COUNT) { btn.classList.add('hidden'); return; }
+    btn.classList.remove('hidden');
+    if (showingAll) {
+      btn.textContent = '▲ Kam Dikhayen';
+    } else {
+      btn.textContent = '▼ Aur ' + (allReviews.length - SHOW_COUNT) + ' Reviews Dekhen';
+    }
+  }
+
+  function toggleLoadMore() {
+    showingAll = !showingAll;
+    renderReviews();
+    if (!showingAll) document.getElementById('reviews').scrollIntoView({behavior:'smooth'});
+  }
+
+  function updateSummary() {
+    const total = allReviews.length;
+    const avg = total ? (allReviews.reduce((s,r) => s+r.stars, 0) / total) : 0;
+    const el = document.getElementById('avgNum');
+    const elStars = document.getElementById('avgStars');
+    const elTotal = document.getElementById('totalCount');
+    if (el) el.textContent = avg.toFixed(1);
+    if (elStars) elStars.textContent = '★'.repeat(Math.round(avg)) + '☆'.repeat(5-Math.round(avg));
+    if (elTotal) elTotal.textContent = total;
+    // bars
+    for (let s = 5; s >= 1; s--) {
+      const count = allReviews.filter(r => r.stars === s).length;
+      const bar = document.getElementById('bar'+s);
+      const cnt = document.getElementById('cnt'+s);
+      if (bar) bar.style.width = (total ? (count/total*100) : 0) + '%';
+      if (cnt) cnt.textContent = count;
+    }
+  }
+
+  function setStars(val) {
+    selectedStars = val;
+    document.querySelectorAll('#starSelector .star-btn').forEach((btn, i) => {
+      btn.classList.toggle('selected', i < val);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    // Hover effects
+    document.querySelectorAll('#starSelector .star-btn').forEach((btn, i) => {
+      btn.addEventListener('mouseenter', () => {
+        document.querySelectorAll('#starSelector .star-btn').forEach((b,j) => b.classList.toggle('hovered', j<=i));
+      });
+      btn.addEventListener('mouseleave', () => {
+        document.querySelectorAll('#starSelector .star-btn').forEach(b => b.classList.remove('hovered'));
+      });
+    });
+    renderReviews();
+  });
+
+  function submitReview() {
+    const name = document.getElementById('reviewName').value.trim();
+    const service = document.getElementById('reviewService').value;
+    const text = document.getElementById('reviewText').value.trim();
+    if (!selectedStars) { alert('⭐ Kripya star rating select karein!'); return; }
+    if (!name) { alert('📝 Kripya apna naam likhein!'); return; }
+    if (!service) { alert('💄 Kripya service select karein!'); return; }
+    if (text.length < 10) { alert('✍️ Thoda aur likhein!'); return; }
+
+    allReviews.unshift({ stars: selectedStars, name, service, text });
+    showingAll = false;
+    renderReviews();
+
+    document.getElementById('reviewSuccess').style.display = 'block';
+    setTimeout(() => document.getElementById('reviewSuccess').style.display = 'none', 3000);
+
+    selectedStars = 0;
+    document.querySelectorAll('#starSelector .star-btn').forEach(b => b.classList.remove('selected','hovered'));
+    document.getElementById('reviewName').value = '';
+    document.getElementById('reviewService').value = '';
+    document.getElementById('reviewText').value = '';
+
+    document.getElementById('reviewsContainer').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+
+
+  // ===== ACHIEVEMENT SLIDER =====
+  let achIdx = 0;
+  const ACH_TOTAL = 5;
+  let achTimer;
+
+  function achMove(dir) {
+    achIdx = (achIdx + dir + ACH_TOTAL) % ACH_TOTAL;
+    achUpdate();
+    resetAchTimer();
+  }
+  function achGoTo(idx) {
+    achIdx = idx;
+    achUpdate();
+    resetAchTimer();
+  }
+  function achUpdate() {
+    document.getElementById('achTrack').style.transform = 'translateX(-' + (achIdx * 100) + '%)';
+    document.querySelectorAll('#achDots .ach-dot').forEach((d,i) => d.classList.toggle('active', i===achIdx));
+    document.getElementById('achCounter').textContent = (achIdx+1) + ' / ' + ACH_TOTAL;
+  }
+  function resetAchTimer() {
+    clearInterval(achTimer);
+    achTimer = setInterval(() => achMove(1), 4000);
+  }
+
+  // Touch swipe for achievement slider
+  const achWrap = document.querySelector('.ach-slider-wrap');
+  if (achWrap) {
+    let achStartX = 0;
+    achWrap.addEventListener('touchstart', e => achStartX = e.touches[0].clientX, {passive:true});
+    achWrap.addEventListener('touchend', e => {
+      const diff = achStartX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) achMove(diff > 0 ? 1 : -1);
+    });
+  }
+
+  // Auto-start achievement slider
+  document.addEventListener('DOMContentLoaded', function() {
+    achTimer = setInterval(() => achMove(1), 4000);
+  });
+
+
+  let fcIdx = 0;
+  function fcMove(dir) { fcIdx = (fcIdx + dir + 9) % 9; fcUpdate(); }
+  function fcGoTo(idx) { fcIdx = idx; fcUpdate(); }
+  function fcUpdate() {
+    document.getElementById('fcTrack').style.transform = 'translateX(-' + (fcIdx*100) + '%)';
+    document.querySelectorAll('#fcDots .slider-dot').forEach((d,i) => d.style.background = i===fcIdx ? 'var(--pink)' : '#ddd');
+  }
+
+
+  let hairIdx = 0;
+  function hairMove(dir) { hairIdx = (hairIdx + dir + 2) % 2; hairUpdate(); }
+  function hairGoTo(idx) { hairIdx = idx; hairUpdate(); }
+  function hairUpdate() {
+    document.getElementById('hairTrack').style.transform = 'translateX(-' + (hairIdx*100) + '%)';
+    document.querySelectorAll('#hairDots .slider-dot').forEach((d,i) => d.style.background = i===hairIdx ? 'var(--pink)' : '#ddd');
+  }
+
+
+  let hcIdx = 0;
+  function hcMove(dir) { hcIdx = (hcIdx + dir + 6) % 6; hcUpdate(); }
+  function hcGoTo(idx) { hcIdx = idx; hcUpdate(); }
+  function hcUpdate() {
+    document.getElementById('hcTrack').style.transform = 'translateX(-' + (hcIdx*100) + '%)';
+    document.querySelectorAll('#hcDots .slider-dot').forEach((d,i) => d.style.background = i===hcIdx ? 'var(--pink)' : '#ddd');
+  }
+
+
+  let waxIdx = 0;
+  function waxMove(dir) { waxIdx = (waxIdx + dir + 3) % 3; waxUpdate(); }
+  function waxGoTo(idx) { waxIdx = idx; waxUpdate(); }
+  function waxUpdate() {
+    document.getElementById('waxTrack').style.transform = 'translateX(-' + (waxIdx*100) + '%)';
+    document.querySelectorAll('#waxDots .slider-dot').forEach((d,i) => d.style.background = i===waxIdx ? 'var(--pink)' : '#ddd');
+  }
+
+
+  let htIdx = 0;
+  function htMove(dir) { htIdx = (htIdx + dir + 3) % 3; htUpdate(); }
+  function htGoTo(idx) { htIdx = idx; htUpdate(); }
+  function htUpdate() {
+    document.getElementById('htTrack').style.transform = 'translateX(-' + (htIdx*100) + '%)';
+    document.querySelectorAll('#htDots .slider-dot').forEach((d,i) => d.style.background = i===htIdx ? 'var(--pink)' : '#ddd');
+  }
+
+</script>
+</body>
+</html>
